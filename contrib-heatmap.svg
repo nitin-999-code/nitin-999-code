@@ -755,5 +755,5 @@
 <rect x="810" y="179" width="13" height="13" rx="2" fill="#26a641" />
 <rect x="825" y="179" width="13" height="13" rx="2" fill="#39d353" />
 <text class="label" x="844" y="190">More</text>
-<text class="stat mono" x="50" y="209"><tspan class="stat-val">226</tspan> contributions  ·  <tspan class="stat-val">1</tspan> day streak  ·  <tspan class="stat-val">131</tspan> longest streak</text>
+<text class="stat mono" x="50" y="209"><tspan class="stat-val">226</tspan> contributions  ·  <tspan class="stat-val">0</tspan> day streak  ·  <tspan class="stat-val">131</tspan> longest streak</text>
 </svg>
